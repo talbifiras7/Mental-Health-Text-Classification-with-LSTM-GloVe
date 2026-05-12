@@ -19,3 +19,12 @@ Thumbs.db
 
 # ===== Jupyter Notebook =====
 .ipynb_checkpoints/
+
+# Dataset files
+*.csv
+*.zip
+
+# Embeddings
+glove*
+*.txt
+
